@@ -1,0 +1,6 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"","60090","validate, login successful text","","2026-12-15","failed","2026-12-15","","Form Authentication","",""
+"","60774","validate, add element button is visible","","2026-12-15","failed","2026-12-15","","Add Remove Elements","",""
+"","60589","validate, delete button is not visible & not exist","","2026-12-15","failed","2026-12-15","","Add Remove Elements","",""
+"","60588","validate, delete button is visible & exist","","2026-12-15","failed","2026-12-15","","Add Remove Elements","",""
+"","194","validate, hearder text and ab testing header text","","2026-12-15","passed","2026-12-15","","A/B Testing","",""
